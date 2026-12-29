@@ -1,7 +1,7 @@
 ---
 name: Предложить улучшение
 about: Предложи функцию или изменение
- title: "[Идея]: "
+title: "[Идея]: "
 labels: enhancement
 assignees: ""
 ---
