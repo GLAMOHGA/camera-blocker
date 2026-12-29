@@ -1,3 +1,9 @@
+<div align="center">
+
+![Camera Blocker — camera privacy utility](.github/assets/camera-blocker-cover.svg)
+
+</div>
+
 ## Зачем
 
 - Чтобы случайно не показать лицо, например если камера включилась в Discord.
