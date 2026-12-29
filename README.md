@@ -6,7 +6,7 @@
 
 Небольшая Windows-утилита для быстрого управления веб-камерой.
 
-[Скачать](https://github.com/GLAMOHGA/camera-blocker/releases) · [Сообщить о проблеме](https://github.com/GLAMOHGA/camera-blocker/issues/new) · [Предложить идею](https://github.com/GLAMOHGA/camera-blocker/issues/new?template=feature_request.md)
+[Скачать](https://github.com/GLAMOHGA/camera-blocker/releases) · [Сообщить о проблеме](https://github.com/GLAMOHGA/camera-blocker/issues/new?template=bug_report.md) · [Предложить идею](https://github.com/GLAMOHGA/camera-blocker/issues/new?template=feature_request.md)
 
 ![Платформа: Windows](https://img.shields.io/badge/platform-Windows-3978c5?style=flat-square)
 ![Язык интерфейса: русский](https://img.shields.io/badge/interface-русский-39a978?style=flat-square)
@@ -40,7 +40,7 @@
 
 ## Приватность и безопасность
 
-Camera Blocker не должен запрашивать доступ к аккаунтам или отправлять видео с камеры. Перед запуском скачанного `.exe` проверяй источник и заметки к релизу. Не запускай сборки, если не доверяешь их происхождению.
+Пока нет готовой сборки, поведение программы проверить нельзя. Перед запуском скачанного `.exe` проверяй источник и заметки к релизу. Не запускай сборки, если не доверяешь их происхождению.
 
 ## Обратная связь
 
