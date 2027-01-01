@@ -1,19 +1,30 @@
-<div align="center">
-  <h1>Camera Blocker</h1>
-</div>
+# Camera Blocker
+
+## Why
+- Prevent accidental video feed exposure (e.g., Discord). 
+- Stop RATs from spying through the camera while blocked.
+
+## Features
+- One‑click enable/disable.
+- Dark/light theme.
+- Auto‑start on Windows login.
+- System tray notification of camera status.
+
+## Installation
+1. Download the latest release from the **Releases** page.
+2. Run the installer or copy the executable to a folder of your choice.
+3. (Optional) Add a shortcut to the startup folder for auto‑launch.
+
+## Usage
+- Press **Ctrl+Shift+M** to toggle the camera.
+- Right‑click the tray icon for settings.
+
+## System requirements
+- Windows 10 or newer.
+- No additional runtimes required.
+
+## License
+MIT © 2024 GLAMOHGA
 
 ---
-
-## Зачем
-
-- Чтобы случайно не показать лицо, например если камера включилась в Discord.
-- Чтобы шпионская программа (RAT) не могла подсматривать через камеру, пока блокировка включена.
-
-Выключенная камера блокируется несколькими способами: приложения её больше не видят, а в системе она фактически отключена.
-
-## Возможности
-
-- Включение и выключение камеры одной кнопкой.
-- Тёмная и светлая тема.
-- Автозапуск при входе в Windows.
-- Уведомление при входе в систему: камера заблокирована или нет.
+[![Release](https://img.shields.io/github/v/release/GLAMOHGA/camera-blocker)](https://github.com/GLAMOHGA/camera-blocker/releases)
